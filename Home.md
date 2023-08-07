@@ -7,7 +7,18 @@
 ***
 Here you will find a collection for learning resources on Deep Learning.
 
+## General 
 
+* [Introduction to LLMs](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs)
+* [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
+* [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
+
+***
+
+## More specific
+
+* [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
+* [Use of ChatGPT or other LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 
 ***
 
