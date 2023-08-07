@@ -1,5 +1,12 @@
 ## What are Large Language Models
 
+
+<img src="https://images.unsplash.com/photo-1655721528985-c491cc1a3d57?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width="800">
+
+(Image credit: [Google DeepMind](https://unsplash.com/@googledeepmind). Unsplash)
+
+***
+
 [Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are a type of artificial intelligence (AI) that are trained on massive datasets of text and code. This is known as [Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence), and allows the models to learn the patterns and relationships between words, which in turn allows them to perform a variety of tasks, including:
 
 * **[Generating text:](https://en.wikipedia.org/wiki/Natural_language_generation)** LLMs can be used to generate text that is similar to human-written text. This can be used for a variety of purposes, such as creating chatbots, writing articles, or generating creative content.
@@ -18,6 +25,47 @@ Here are some of the current applications of LLMs:
 
 LLMs are still a new technology, but they have the potential to have a major impact on the way we interact with computers. As they continue to develop, we can expect to see even more innovative and exciting applications for this technology.
 
+***
+## ChatGPT
+
+
+[OpenAI](https://openai.com/) [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), (and its variants [Google Bard](https://en.wikipedia.org/wiki/Bard_(chatbot)), and [Anthropic](https://www.anthropic.com/) [Claude AI](https://en.wikipedia.org/wiki/Anthropic#Claude))a large language model, gained popularity and attention when it was introduced, but many people still don't understand how it works.
+
+Unlike conventional software, ChatGPT is built on a neural network trained on billions of words of ordinary language, making it difficult for anyone to fully comprehend its inner workings.
+
+Although researchers are working to gain a better understanding, it will take years or even decades to fully comprehend LLMs.
+This article aims to explain the inner workings of language models by discussing word vectors, transformers, and the training process.
+
+### Word vectors
+
+In languages like English, words are represented as a sequence of letters, like C-A-T for _cat_. Language models use vectors (a list of 300 numbers, for example). Words live in this 300-dimensional "word space". Words with similar meanings are placed closed together. Example of words close to _cat_ are: _kitten_, _dog_, _pet_.   
+
+Similarly, words that are close together are: _big_ and _small_ (size), _german_ and _Germany_ (nationality, language), _Berlin_ and _Germany_ (capital), _mouse_ and _mice_ (plural), _man_ to _woman_ (gender), _king_ and _queen_ (role).
+
+### Word meaning depends on context
+
+In Linguistics, there are several ways to classify words. 
+
+* [_Polysemy_](https://en.wikipedia.org/wiki/Polysemy), words with closely related meanings: _magazine_, _bank_, _man_, ...
+* [_Homonyms_](https://en.wikipedia.org/wiki/Homonym), words having the same name but unrelated meanings: _bank_, _row_, _bark_, ...
+* [_Homophones_ / _Homgraphs_](https://en.wikipedia.org/wiki/Homophone), words that are pronounced the same but have different meaning: _rose_, _read_, by (buy), merry (marry, Mary), depend (deep end), example (egg sample), ...
+* Ambiguous: "the professor urged the student to do _her_ homework", "fruit _flies_ like a banana" 
+
+We usually resolve ambiguities based on context, with no deterministic rules for doing this. Language models with the help of word vectors, provide a way of having a precise meaning in a specific context.
+ 
+### Transforming word vectors into word predictions
+
+The [Generative Pre-Trained Transformer](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer 3)  [(GPT-3)](https://en.wikipedia.org/wiki/GPT-3) is behind the original of chatGPT [large language model](https://en.wikipedia.org/wiki/Large_language_model) released by OpenAI in 2020. GPT-3 [Transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) is organized in dozens of [neural network layers](https://en.wikipedia.org/wiki/Artificial_neural_network).
+
+Suppose we have the partial sentence: "John wants his bank to cash the". These words, represented as [word2vec](https://en.wikipedia.org/wiki/Word2vec)-style vectors are fed into the first transformer, as shown in the figure below. 
+
+<img src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04891f5c-6869-4413-a32f-b1176d5a232f_1600x1001.png" width="600">
+
+The transformer figures out that _wants_ and _cash_ are verbs (which are also nouns). The next layer figures out that _bank_ is a financial institution and not a river _bank_, and that the pronoun _his_ refers to _John_.
+
+This is a simple example of a two layer model. GPT-3 has 96 layers, and word vectors of 12,288 dimensions. 
+
+In a 1,000 word story, the 60th layer might include a vector vector with comment like "John (main character, male, married to Cherryl, cousin of Donad, from Minnesota, currently in Boise, trying to find his missing wallet)".
 
 *** 
 
