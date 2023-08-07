@@ -71,7 +71,7 @@ In a 1,000 word story, the 60th layer might include a vector vector with comment
 
 ## References
 
-* [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy Bee Lee, Sean Trott. Understanding AI. July 17th, 2023. 
+* [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy B. Lee, Sean Trott. Understanding AI. July 17th, 2023. 
 
 
 *** 
