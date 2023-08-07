@@ -72,7 +72,8 @@ In a 1,000 word story, the 60th layer might include a vector vector with comment
 ## References
 
 * [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy B. Lee, Sean Trott. Understanding AI. July 17th, 2023. 
-
+* [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
+* [What we know about LLMs (Primer)](https://willthompson.name/what-we-know-about-llms-primer). Will Thompson. July 23rd, 2023. 
 
 *** 
 
