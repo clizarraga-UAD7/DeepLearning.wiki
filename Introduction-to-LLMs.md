@@ -33,9 +33,11 @@ LLMs are still a new technology, but they have the potential to have a major imp
 
 Multiple large language models have been developed, including 
 
-- [GPT-3](https://en.wikipedia.org/wiki/GPT-3) (Jun 2020), [GPT-3.5](https://en.wikipedia.org/wiki/GPT-3#GPT-3.5) (Mar 2022)  and [GPT-4](https://en.wikipedia.org/wiki/GPT-4) (Mar 2023) from OpenAI, 
+- [GPT-3](https://en.wikipedia.org/wiki/GPT-3) (Jun 2020), [GPT-3.5](https://en.wikipedia.org/wiki/GPT-3#GPT-3.5) (Mar 2022)  and [GPT-4](https://en.wikipedia.org/wiki/GPT-4) (Mar 2023) in ChatGPT from OpenAI, 
 - [LLaMA](https://en.wikipedia.org/wiki/LLaMA) (Feb 2023),  LLaMa-2 (Jul 2023) from Meta, 
-- [PaLM](https://en.wikipedia.org/wiki/PaLM) (Mar 2023), PaLM 2 (May 2023)from Google, 
+- [PaLM](https://en.wikipedia.org/wiki/PaLM) (Mar 2023), PaLM 2 (May 2023) in Bard from Google, 
+- [Claude](https://en.wikipedia.org/wiki/Anthropic#Claude) (Jul 2023) from Anthropic A.I., 
+- [Ernie Bot 3.0 Titan (Wenxin Yiyin)](https://en.wikipedia.org/wiki/Ernie_Bot) (Mar 2023) from Baidu,
 
 which can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
 
@@ -68,6 +70,8 @@ _Relative frequency of letters in English language root words_ (CC Image credit:
 In languages like English, words are represented as a sequence of letters, like C-A-T for _cat_. Language models use vectors (a list of 300 numbers, for example). Words live in this 300-dimensional "word space". Words with similar meanings are placed closed together. Example of words close to _cat_ are: _kitten_, _dog_, _pet_.   
 
 Similarly, words that are close together are: _big_ and _small_ (size), _german_ and _Germany_ (nationality, language), _Berlin_ and _Germany_ (capital), _mouse_ and _mice_ (plural), _man_ to _woman_ (gender), _king_ and _queen_ (role).
+
+<img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1610e32f-6e98-4d6b-85e4-14f9abda902c_1600x656.png" width=800>
 
 ### Word meaning depends on context
 
