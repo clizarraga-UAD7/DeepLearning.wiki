@@ -40,11 +40,11 @@ Multiple large language models have been developed, including
 which can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
 
 
-<img src="https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1-768x1082.png" width="640">
+<img src="https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1-768x1082.png" width="480">
 
 _Transformer Architecture_ (CC Image credit: Wikimedia Commons)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Multiple_attention_heads.png/407px-Multiple_attention_heads.png" width="640">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Multiple_attention_heads.png/407px-Multiple_attention_heads.png" width="480">
 
 _Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
@@ -60,6 +60,10 @@ Although researchers are working to gain a better understanding, it will take ye
 This article aims to explain the inner workings of language models by discussing word vectors, transformers, and the training process.
 
 ### Word vectors
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/English_letter_frequency_%28frequency%29.svg/600px-English_letter_frequency_%28frequency%29.svg.png" width="480">
+
+_Relative frequency of letters in English language root words_ (CC Image credit: Wikimedia Commons)
 
 In languages like English, words are represented as a sequence of letters, like C-A-T for _cat_. Language models use vectors (a list of 300 numbers, for example). Words live in this 300-dimensional "word space". Words with similar meanings are placed closed together. Example of words close to _cat_ are: _kitten_, _dog_, _pet_.   
 
