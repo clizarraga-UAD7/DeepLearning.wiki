@@ -7,7 +7,13 @@
 
 ***
 
-[Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are a type of artificial intelligence (AI) that are trained on massive datasets of text and code. This is known as [Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence), and allows the models to learn the patterns and relationships between words, which in turn allows them to perform a variety of tasks, including:
+## Summary of Large Language Models
+
+[Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are [deep learning models](https://en.wikipedia.org/wiki/Deep_learning) that are trained to work on human languages. They are capable of understanding and generating text in a human-like fashion. LLMs are based on large [transformer models](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) that use a combination of [artificial neural networks](https://en.wikipedia.org/wiki/Artificial_neuron) and [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) techniques to process and generate text.
+
+Overall, LLMs represent a significant advance in the field of natural language processing and have the potential to revolutionize the way we interact with computers and other digital devices.
+
+[Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are trained on massive datasets of text and code. This is known as [Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence), and allows the models to learn the patterns and relationships between words, which in turn allows them to perform a variety of tasks, including:
 
 * **[Generating text:](https://en.wikipedia.org/wiki/Natural_language_generation)** LLMs can be used to generate text that is similar to human-written text. This can be used for a variety of purposes, such as creating chatbots, writing articles, or generating creative content.
 * **[Translating languages:](https://en.wikipedia.org/wiki/Machine_translation)** LLMs can be used to translate text from one language to another. This can be useful for businesses that need to communicate with customers in multiple languages, or for individuals who want to read content in a language they don't speak.
@@ -25,7 +31,24 @@ Here are some of the current applications of LLMs:
 
 LLMs are still a new technology, but they have the potential to have a major impact on the way we interact with computers. As they continue to develop, we can expect to see even more innovative and exciting applications for this technology.
 
+Multiple large language models have been developed, including 
+
+- [GPT-3](https://en.wikipedia.org/wiki/GPT-3) (Jun 2020), [GPT-3.5](https://en.wikipedia.org/wiki/GPT-3#GPT-3.5) (Mar 2022)  and [GPT-4](https://en.wikipedia.org/wiki/GPT-4) (Mar 2023) from OpenAI, 
+- [LLaMA](https://en.wikipedia.org/wiki/LLaMA) (Feb 2023),  LLaMa-2 (Jul 2023) from Meta, 
+- [PaLM](https://en.wikipedia.org/wiki/PaLM) (Mar 2023), PaLM 2 (May 2023)from Google, 
+
+which can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
+
+
+<img src="https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1-768x1082.png" width="640">
+
+_Transformer Architecture_ (CC Image credit: Wikimedia Commons)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Multiple_attention_heads.png/407px-Multiple_attention_heads.png" width="640">
+
+_Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
+
 ## ChatGPT
 
 
