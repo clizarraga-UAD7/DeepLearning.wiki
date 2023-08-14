@@ -87,6 +87,8 @@ Similarly, words that are close together are: _big_ and _small_ (size), _german_
 
 <img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1610e32f-6e98-4d6b-85e4-14f9abda902c_1600x656.png" width=800>
 
+(Image credit: [Understanding AI, Timothy B. Lee and Sean Trott](https://www.understandingai.org/p/large-language-models-explained-with))
+
 ### Word meaning depends on context
 
 In Linguistics, there are several ways to classify words. 
@@ -105,6 +107,8 @@ The [Generative Pre-Trained Transformer](https://en.wikipedia.org/wiki/Generativ
 Suppose we have the partial sentence: "John wants his bank to cash the". These words, represented as [word2vec](https://en.wikipedia.org/wiki/Word2vec)-style vectors are fed into the first transformer, as shown in the figure below. 
 
 <img src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04891f5c-6869-4413-a32f-b1176d5a232f_1600x1001.png" width="600">
+
+(Image credit: [Understanding AI, Timothy B. Lee and Sean Trott](https://www.understandingai.org/p/large-language-models-explained-with))
 
 The transformer figures out that _wants_ and _cash_ are verbs (which are also nouns). The next layer figures out that _bank_ is a financial institution and not a river _bank_, and that the pronoun _his_ refers to _John_.
 
