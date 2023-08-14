@@ -37,7 +37,7 @@ Here are some of the current applications of LLMs:
 
 <img src="https://github.com/Mooler0410/LLMsPracticalGuide/raw/main/imgs/tree.jpg" width=840>
 
-(Image credit: [Mooler0410](https://github.com/Mooler0410/LLMsPracticalGuide)
+(Image credit: [Mooler0410](https://github.com/Mooler0410/LLMsPracticalGuide))
 
 LLMs are still a new technology, but they have the potential to have a major impact on the way we interact with computers. As they continue to develop, we can expect to see even more innovative and exciting applications for this technology.
 
@@ -118,6 +118,8 @@ In a 1,000 word story, the 60th layer might include a vector vector with comment
 
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_GPT_Training.png?raw=true" width="840">
 
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
+
 From the above image, the GPT Assistant training pipeline consists of four stages: 
 * Pretraining
 * Supervised Finetuning
@@ -130,15 +132,21 @@ Before pretraining takes place, there two preparation steps: Data collection and
 
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_DataCollection.png?raw=true" width="840">
 
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
+
 The major LLMs, GPT-4, Claude, PaLM, or LLaMA 2, don't disclose the datasets they have used to train their models. From the above table, we can observe the datasets and sizes used to train the LLaMA model from Meta (Facebook). They use publicly available datasets on the Internet. There is only one proportion of the datasets that include near 200,000 available pirated books on the internet. There are already suits against OpenAi and Meta for copyright infringement (See [note](https://www.cnn.com/2023/07/10/tech/sarah-silverman-openai-meta-lawsuit/index.html)).
 
 ### Tokenization
 
 <img src="https://pbs.twimg.com/media/Fw3mDQ9aAAAH4aC.jpg" width=840>
 
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
+
 Tokenization is a loseless translation between pieces of words to integers. LLaMA has trained between 1-1.4 Trillion tokens versus 300 Billion in GPT-3.
 
 <img src="https://pbs.twimg.com/media/Fw3mEoEaAAI035f.jpg" width=840>
+
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
 
 ### Pretraining
 
@@ -152,9 +160,13 @@ Example
 
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_Training3.png?raw=true" width=840>
 
+(Images credits: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
+
 ### Supervised Finetuning
  
 <img src="https://pbs.twimg.com/media/Fw3mKQ3acAAiPDC.jpg" width=840>
+
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
 
 This process is still not a good quality product.Users review the generated outputs of questions with the Supervised Tuning Model and compare 3 versions and rank which was the best. Then the model is retrained with the selections by the users. 
 
@@ -164,6 +176,8 @@ This process is still not a good quality product.Users review the generated outp
 
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RM_Training.png?raw=true" width=840>
 
+(Images credits: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
+
 This is done by weighting the better voted responses. 
 
 ### Reinforcement Learning
@@ -171,6 +185,8 @@ This is done by weighting the better voted responses.
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RL_Modeling.png?raw=true" width=840>
 
 <img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RL_Training.png?raw=true" width=840>
+
+(Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
 
 ### Final remarks
 
