@@ -37,7 +37,7 @@ Here are some of the current applications of LLMs:
 
 <img src="https://github.com/Mooler0410/LLMsPracticalGuide/raw/main/imgs/tree.jpg" width=840>
 
-(Image credit: [Mooler0410](https://github.com/Mooler0410/LLMsPracticalGuide))
+(Image credit: [Mooler0410](https://github.com/Mooler0410/LLMsPracticalGuide) )
 
 LLMs are still a new technology, but they have the potential to have a major impact on the way we interact with computers. As they continue to develop, we can expect to see even more innovative and exciting applications for this technology.
 
