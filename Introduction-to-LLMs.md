@@ -188,7 +188,7 @@ This is done by weighting the better voted responses.
 
 (Image credit: [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy.)
 
-### Final remarks
+## Final remarks
 
 Things we need to keep in mind about LLMs:
 * Base models do not answer questions
