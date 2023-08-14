@@ -7,6 +7,10 @@
 
 ***
 
+:bookmark: ▶️ [**See a slide presentation**](https://tinyurl.com/IntroLLMs)
+
+***
+
 ## Summary of Large Language Models
 
 [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are [deep learning models](https://en.wikipedia.org/wiki/Deep_learning) that are trained to work on human languages. They are capable of understanding and generating text in a human-like fashion. LLMs are based on large [transformer models](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) that use a combination of [artificial neural networks](https://en.wikipedia.org/wiki/Artificial_neuron) and [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) techniques to process and generate text.
@@ -29,6 +33,12 @@ Here are some of the current applications of LLMs:
 * **Content generation:** LLMs are being used to generate content, such as articles, blog posts, and even creative writing. This is being used by businesses to create marketing content, and by individuals to share their thoughts and ideas.
 * **Machine translation:** LLMs are being used to improve machine translation. This is making it possible to translate text from one language to another more accurately and fluently.
 
+## Large Language Models development
+
+<img src="https://github.com/Mooler0410/LLMsPracticalGuide/raw/main/imgs/tree.jpg" width=840>
+
+(Image credit: [Mooler0410](https://github.com/Mooler0410/LLMsPracticalGuide)
+
 LLMs are still a new technology, but they have the potential to have a major impact on the way we interact with computers. As they continue to develop, we can expect to see even more innovative and exciting applications for this technology.
 
 Multiple large language models have been developed, including 
@@ -39,8 +49,13 @@ Multiple large language models have been developed, including
 - [Claude](https://en.wikipedia.org/wiki/Anthropic#Claude) (Jul 2023) from Anthropic A.I., 
 - [Ernie Bot 3.0 Titan (Wenxin Yiyin)](https://en.wikipedia.org/wiki/Ernie_Bot) (Mar 2023) from Baidu,
 
-which can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
+There is a [LLMs ratings & performance Leaderboard](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard), where you can follow the recent LLMs performance tests (Aug 2023 LLMs ratings below): 
 
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/MML_Leaderboard_Aug2023.png?raw=true" width="840">
+ 
+
+
+LLMs can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
 
 <img src="https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1-768x1082.png" width="480">
 
@@ -52,7 +67,6 @@ _Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
 
 ## ChatGPT
-
 
 [OpenAI](https://openai.com/) [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), (and its variants [Google Bard](https://en.wikipedia.org/wiki/Bard_(chatbot)), and [Anthropic](https://www.anthropic.com/) [Claude AI](https://en.wikipedia.org/wiki/Anthropic#Claude))a large language model, gained popularity and attention when it was introduced, but many people still don't understand how it works.
 
@@ -96,15 +110,95 @@ The transformer figures out that _wants_ and _cash_ are verbs (which are also no
 
 This is a simple example of a two layer model. GPT-3 has 96 layers, and word vectors of 12,288 dimensions. 
 
-In a 1,000 word story, the 60th layer might include a vector vector with comment like "John (main character, male, married to Cherryl, cousin of Donad, from Minnesota, currently in Boise, trying to find his missing wallet)".
+In a 1,000 word story, the 60th layer might include a vector vector with comment like "John (main character, male, married to Cherryl, cousin of Donald, from Minnesota, currently in Boise, trying to find his missing wallet)".
 
 *** 
+
+## The GPT Assistant Training Pipeline
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_GPT_Training.png?raw=true" width="840">
+
+From the above image, the GPT Assistant training pipeline consists of four stages: 
+* Pretraining
+* Supervised Finetuning
+* Reward Modeling
+* Reinforcement Learning 
+
+Before pretraining takes place, there two preparation steps: Data collection and [Tokenization](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization). 
+
+### Data collection
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_DataCollection.png?raw=true" width="840">
+
+The major LLMs, GPT-4, Claude, PaLM, or LLaMA 2, don't disclose the datasets they have used to train their models. From the above table, we can observe the datasets and sizes used to train the LLaMA model from Meta (Facebook). They use publicly available datasets on the Internet. There is only one proportion of the datasets that include near 200,000 available pirated books on the internet. There are already suits against OpenAi and Meta for copyright infringement (See [note](https://www.cnn.com/2023/07/10/tech/sarah-silverman-openai-meta-lawsuit/index.html)).
+
+### Tokenization
+
+<img src="https://pbs.twimg.com/media/Fw3mDQ9aAAAH4aC.jpg" width=840>
+
+Tokenization is a loseless translation between pieces of words to integers. LLaMA has trained between 1-1.4 Trillion tokens versus 300 Billion in GPT-3.
+
+<img src="https://pbs.twimg.com/media/Fw3mEoEaAAI035f.jpg" width=840>
+
+### Pretraining
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_GPT_Pretraining.png?raw=true" width=840>
+
+Example
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_Training1.png?raw=true" width=840>
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_training2.png?raw=true" width=840>
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_Training3.png?raw=true" width=840>
+
+### Supervised Finetuning
+ 
+<img src="https://pbs.twimg.com/media/Fw3mKQ3acAAiPDC.jpg" width=840>
+
+This process is still not a good quality product.Users review the generated outputs of questions with the Supervised Tuning Model and compare 3 versions and rank which was the best. Then the model is retrained with the selections by the users. 
+
+### Reward Modeling
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RM_Modeling.png?raw=true" width=840>
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RM_Training.png?raw=true" width=840>
+
+This is done by weighting the better voted responses. 
+
+### Reinforcement Learning
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RL_Modeling.png?raw=true" width=840>
+
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/Karpathy_RL_Training.png?raw=true" width=840>
+
+### Final remarks
+
+Things we need to keep in mind about LLMs:
+* Base models do not answer questions
+* They only want to complete internet documents
+* They can be tricked into performing tasks with prompt engineering
+* Models may be biased
+* Models may fabricate (“hallucinate”) information
+* Models may have reasoning errors
+* Models may have knowledge cutoffs (e.g. September 2021)
+* Models are susceptible to prompt injection, “jailbreak” attacks, data poisoning attacks,...
+
 
 ## References
 
 * [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy B. Lee, Sean Trott. Understanding AI. July 17th, 2023. 
 * [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
+* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide).
+* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard) 
 * [What we know about LLMs (Primer)](https://willthompson.name/what-we-know-about-llms-primer). Will Thompson. July 23rd, 2023. 
+* [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
+* [Catching up on the weird world of LLMs](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/). Simon Willison. Aug 3, 2023. 
+* [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
+* [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
+* [Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/abs/2307.09288). Hugo Touvron _et al_. Jul 19, 2023. 
+
+
 
 *** 
 
