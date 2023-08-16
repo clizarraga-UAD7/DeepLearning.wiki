@@ -217,7 +217,7 @@ Things we need to keep in mind about LLMs:
 * [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
 * [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
 * [Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/abs/2307.09288). Hugo Touvron _et al_. Jul 19, 2023. 
-
+* [Patterns for Building LLM-based Systems & Products](https://eugeneyan.com/writing/llm-patterns/). Eugene Yan. Jul, 2023. 
 
 
 *** 
