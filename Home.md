@@ -26,9 +26,8 @@ Created: 08/06/2023
 
 Updated: 08/06/2023
 
-Carlos Lizárraga
-
-University of Arizona, Data Science Institute
+Carlos Lizárraga, [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute,
+University of Arizona. 
 
 
 
