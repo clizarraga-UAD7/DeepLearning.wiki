@@ -65,17 +65,19 @@ _Transformer Architecture_ (CC Image credit: Wikimedia Commons)
 _Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
 
-(See: [**LLM Models Architecture Visualization**](https://bbycroft.net/llm))
-
-***
 ## ChatGPT
 
-[OpenAI](https://openai.com/) [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), (and its variants [Google Bard](https://en.wikipedia.org/wiki/Bard_(chatbot)), and [Anthropic](https://www.anthropic.com/) [Claude AI](https://en.wikipedia.org/wiki/Anthropic#Claude))a large language model, gained popularity and attention when it was introduced, but many people still don't understand how it works.
+[OpenAI](https://openai.com/) [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), (and its variants [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)), and [Anthropic](https://www.anthropic.com/) [Claude AI](https://en.wikipedia.org/wiki/Anthropic#Claude))a large language model, gained popularity and attention when it was introduced, but many people still don't understand how it works.
 
 Unlike conventional software, ChatGPT is built on a neural network trained on billions of words of ordinary language, making it difficult for anyone to fully comprehend its inner workings.
 
 Although researchers are working to gain a better understanding, it will take years or even decades to fully comprehend LLMs.
 This article aims to explain the inner workings of language models by discussing word vectors, transformers, and the training process.
+
+
+(See: [**LLM Models Architecture Visualization**](https://bbycroft.net/llm))
+
+***
 
 ### Word vectors
 
