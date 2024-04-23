@@ -44,16 +44,15 @@ LLMs are still a new technology, but they have the potential to have a major imp
 Multiple large language models have been developed, including 
 
 - [GPT-3](https://en.wikipedia.org/wiki/GPT-3) (Jun 2020), [GPT-3.5](https://en.wikipedia.org/wiki/GPT-3#GPT-3.5) (Mar 2022)  and [GPT-4](https://en.wikipedia.org/wiki/GPT-4) (Mar 2023) in ChatGPT from OpenAI, 
-- [LLaMA](https://en.wikipedia.org/wiki/LLaMA) (Feb 2023),  LLaMa-2 (Jul 2023) from Meta, 
-- [PaLM](https://en.wikipedia.org/wiki/PaLM) (Mar 2023), PaLM 2 (May 2023) in Bard from Google, 
+- [LLaMA](https://en.wikipedia.org/wiki/LLaMA) (Feb 2023),  LLaMA-2 (Jul 2023), LLaMA-3 (Apr 2024) from Meta, 
+- [Gemini/Bard](https://en.wikipedia.org/wiki/Gemini_(chatbot)) (Mar 2023) from Google, 
 - [Claude](https://en.wikipedia.org/wiki/Anthropic#Claude) (Jul 2023) from Anthropic A.I., 
-- [Ernie Bot 3.0 Titan (Wenxin Yiyin)](https://en.wikipedia.org/wiki/Ernie_Bot) (Mar 2023) from Baidu,
+- [Mistral](https://en.wikipedia.org/wiki/Mistral_AI) (Apr 2023) from Mistral AI.
 
-There is a [LLMs ratings & performance Leaderboard](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard), where you can follow the recent LLMs performance tests (Aug 2023 LLMs ratings below): 
+There is a [LLMs ratings & performance Leaderboard](https://chat.lmsys.org/?leaderboard), where you can follow the recent LLMs performance tests (Apr 2024 LLMs ratings below): 
 
-<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/MML_Leaderboard_Aug2023.png?raw=true" width="840">
+<img src="https://github.com/clizarraga-UAD7/DeepLearning/blob/main/images/LLM_Leaderboard.png" width="840">
  
-
 
 LLMs can understand language, generate text, and are based on [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) with [attention mechanisms](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to capture context and generate text based on previously generated tokens.
 
@@ -65,6 +64,8 @@ _Transformer Architecture_ (CC Image credit: Wikimedia Commons)
 
 _Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
+
+(See: [**LLM Models Architecture Visualization**](https://bbycroft.net/llm)
 
 ## ChatGPT
 
@@ -224,7 +225,7 @@ Things we need to keep in mind about LLMs:
 
 Created: 08/06/2023
 
-Updated: 08/14/2023
+Updated: 04/22/2024
 
 Carlos Lizárraga
 
