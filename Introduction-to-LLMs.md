@@ -65,8 +65,9 @@ _Transformer Architecture_ (CC Image credit: Wikimedia Commons)
 _Attention Mechanism_ (CC Image credit: Wikimedia Commons)
 ***
 
-(See: [**LLM Models Architecture Visualization**](https://bbycroft.net/llm)
+(See: [**LLM Models Architecture Visualization**](https://bbycroft.net/llm))
 
+***
 ## ChatGPT
 
 [OpenAI](https://openai.com/) [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT), (and its variants [Google Bard](https://en.wikipedia.org/wiki/Bard_(chatbot)), and [Anthropic](https://www.anthropic.com/) [Claude AI](https://en.wikipedia.org/wiki/Anthropic#Claude))a large language model, gained popularity and attention when it was introduced, but many people still don't understand how it works.
