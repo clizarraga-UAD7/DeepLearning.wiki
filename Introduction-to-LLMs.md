@@ -60,10 +60,43 @@ LLMs can understand language, generate text, and are based on [transformer archi
 
 _Transformer Architecture_ (CC Image credit: Wikimedia Commons)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Multiple_attention_heads.png/407px-Multiple_attention_heads.png" width="480">
-
-_Attention Mechanism_ (CC Image credit: Wikimedia Commons)
+**See how LLMs predict the next word. LLMs are probabilistic models: [The Transformer Explainer](https://poloclub.github.io/transformer-explainer/)** :eyes:
 ***
+
+## The "Stochastic Parrot" Analogy
+
+The term **"stochastic parrot"** is a powerful metaphor for how Large Language Models (LLMs) generate language. The phrase was popularized by the landmark 2021 research paper *"On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?"* co-authored by Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Margaret Mitchell.
+
+To explain this to a writing-focused audience, it helps to unpack the two words:
+
+### 1. The "Stochastic" (The Math)
+
+**Stochastic** means "randomly determined" or "probabilistic."
+
+When an AI generates text, it is not "thinking" or "understanding" the topic. Instead, it performs a rapid statistical calculation: based on the trillions of sentences it saw during training, it estimates which word (or "token") is most likely to follow the previous one.
+
+- **Example:** If you type "The UArizona Wildcats are...", the model does not "know" who the team is. It simply recognizes that, in its training data, "Wildcats" is often followed by "are" and then words like "playing" or "based in Tucson" with high probability.
+
+### 2. The "Parrot" (The Mimicry)
+
+A **parrot** can mimic human speech convincingly, but it does not understand the meaning, social context, or consequences of the words it repeats.
+
+Similarly, an LLM mimics the **form** of human language—the grammar, tone, and structure—without any underlying **intent** or relationship to the real world. It has no "mental model" of reality; it only has a model of how words relate to other words.
+
+### Why this matters for a Writing Program
+
+This metaphor helps students and faculty understand three critical limitations of Gen AI:
+
+- **Meaning vs. Distribution:** Human writing is driven by a desire to communicate a specific meaning (intent). A stochastic parrot is driven by a mathematical distribution of symbols.
+- **The Hallucination Problem:** Because the model is predicting the "next likely word," it may prioritize a likely-sounding sentence over a factually true one. This is why AI can confidently cite a book or a study that does not actually exist.
+- **Bias Amplification:** If you train a parrot in a room where people shout biased or hateful things, the parrot will repeat them. Because LLMs are trained on the internet, they can mirror the biases, stereotypes, and flaws present in that data.
+
+### Visualizing the Concept
+
+Imagine a giant jar filled with millions of magnetic poetry words. A "stochastic parrot" is a machine that reaches into the jar and pulls out words that "usually go together" based on a set of complex instructions. The result may look like a beautiful poem, but the machine did not feel the emotion behind the words; it simply followed the math of the magnets.
+
+> **Key Takeaway:** In a writing classroom, we can use this to emphasize that **the student provides the "soul" (the intent and truth)**, while the AI can only provide the "shell" (the statistical structure).
+>
 
 ## ChatGPT
 
@@ -81,7 +114,7 @@ This article aims to explain the inner workings of language models by discussing
 
 ### Word vectors
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/English_letter_frequency_%28frequency%29.svg/600px-English_letter_frequency_%28frequency%29.svg.png" width="480">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/English_letter_frequency_%28alphabetic%29.svg/960px-English_letter_frequency_%28alphabetic%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="480">
 
 _Relative frequency of letters in English language root words_ (CC Image credit: Wikimedia Commons)
 
